@@ -1,8 +1,8 @@
 # Cutest Kitten Picture Showdown
 
-![Reward](https://img.shields.io/badge/reward-%242-brightgreen)
-![Deadline](https://img.shields.io/badge/deadline-2026--12--03-blue)
-![Entry](https://img.shields.io/badge/entry-valid-success)
+[![make.fun · u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+[![rank](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/Bradestudio/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/rank.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
+[![reward](https://make.fun/badge/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/Bradestudio/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115/reward.svg)](https://make.fun/bounty/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115)
 
 Entry for [Cutest Kitten Picture Showdown](https://make.fun/competitions/u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115) on make.fun — one AI-generated kitten picture, as endearing as possible. Prize: **$2, winner takes all**.
 
